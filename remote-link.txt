@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://organised-accompanying-presidential-coffee.trycloudflare.com/vnc.html
+URL       : https://craft-festivals-seriously-strategies.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-27 19:26:20
+Created   : 2026-12-27 23:29:29
 =======================================================
